@@ -14,10 +14,10 @@
   },
   "dependencies": {
     "@ebics-mock/shared": "*",
-    "@fastify/cors": "^11.4.1",
-    "@fastify/static": "^10.1.10",
+    "@fastify/cors": "^11.4.3",
+    "@fastify/static": "^10.1.12",
     "@xmldom/xmldom": "^0.9.12",
-    "better-sqlite3": "^13.0.3",
+    "better-sqlite3": "^13.2.0",
     "fastify": "^5.12.8",
     "node-forge": "^1.4.3",
     "xml-crypto": "^6.4.0",
@@ -29,6 +29,6 @@
     "@types/node-forge": "^1.3.14",
     "tsx": "^4.23.15",
     "typescript": "~6.0.3",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.1"
   }
 }
